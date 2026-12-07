@@ -1,8 +1,7 @@
 class Solution:
     def rearrangeArray(self, nums: list[int], k: int) -> list[int]:
         nums.sort(reverse = True)
-        if sum(nums) == k:
-            return []
+        
         s = 0
         for i in range(len(nums)):
             s += nums[i]
