@@ -4,7 +4,7 @@ class Solution:
         if sum(nums) == k:
             return []
         s = 0
-        for i in range(len(nums)-1):
+        for i in range(len(nums)):
             s += nums[i]
             if s == k:
                 j = i + 1
